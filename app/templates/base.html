@@ -4,10 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}Sistema de Chamados{% endblock %}</title>
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/output.css') }}">
     
 </head>
 <body class="bg-gray-50 text-gray-900">
-    {% block content %}{% endblock %}
+    <div class="flex flex-1 flex-col">
+    {% include "partials/_navbar.html" %}
+    </div>
+
+    <div class="flex min-h-screen">
+    {% include "partials/_sidebar.html" %}
+    </div>
+
+    <main class="flex-1 p-6">
+        {% block content %}
+        {% endblock %}
+    </main>
 </body>
 </html>

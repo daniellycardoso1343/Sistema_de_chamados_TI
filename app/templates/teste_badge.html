@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teste Badge</title>
+    <link rel="stylesheet" href="{{  url_for('static', filename='css/output.css')  }}">
+</head>
+<body class="bg-gray-50 p-10">
+    {% set prioridade = 'Alta' %}
+    {% include "partials/_badge_prioridade.html" %}
+
+    {% set prioridade = 'Média' %}
+    {% include "partials/_badge_prioridade.html" %}
+
+    {% set prioridade = 'Baixa' %}
+    {% include "partials/_badge_prioridade.html" %}
+
+</body>
+</html>

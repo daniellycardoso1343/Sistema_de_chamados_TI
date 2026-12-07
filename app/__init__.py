@@ -21,4 +21,11 @@ def create_app():
     def teste():
         return render_template("teste.html")
     
+    @app.route('/teste-badge')
+    def teste_badge():
+        return render_template('teste_badge.html')  
+    
+    from app.auth import bp as auth_bp
+    app.register_blueprint(auth_bp)
+    
     return app
